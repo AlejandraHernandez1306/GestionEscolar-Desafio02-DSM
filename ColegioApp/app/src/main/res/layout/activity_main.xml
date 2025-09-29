@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="2"
+    android:padding="16dp"
+    android:alignmentMode="alignMargins">
+
+    <Button
+        android:id="@+id/registerStudentBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Registrar Estudiante"
+        android:layout_rowWeight="1"
+        android:layout_columnWeight="1"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:backgroundTint="@android:color/holo_green_dark" />
+
+    <Button
+        android:id="@+id/registerGradeBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Registrar Nota"
+        android:layout_rowWeight="1"
+        android:layout_columnWeight="1"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:backgroundTint="@android:color/holo_green_dark" />
+
+    <Button
+        android:id="@+id/listStudentsBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Lista de Estudiantes"
+        android:layout_rowWeight="1"
+        android:layout_columnWeight="1"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:backgroundTint="@android:color/holo_green_dark"
+        tools:ignore="VisualLintButtonSize" />
+
+    <Button
+        android:id="@+id/updateStudentBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Actualizar/Eliminar Estudiante"
+        android:layout_rowWeight="1"
+        android:layout_columnWeight="1"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:backgroundTint="@android:color/holo_green_dark" />
+
+    <Button
+        android:id="@+id/updateGradeBtn"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Actualizar/Eliminar Nota"
+        android:layout_rowWeight="1"
+        android:layout_columnWeight="1"
+        android:padding="12dp"
+        android:layout_margin="8dp"
+        android:backgroundTint="@android:color/holo_green_dark" />
+
+    <Button
+        android:id="@+id/logoutButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cerrar Sesión"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@android:color/holo_red_dark" />
+</GridLayout>

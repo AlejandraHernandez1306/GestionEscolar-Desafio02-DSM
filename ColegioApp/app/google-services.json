@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "291708572033",
+    "firebase_url": "https://collegeapp-69e43-default-rtdb.firebaseio.com",
+    "project_id": "collegeapp-69e43",
+    "storage_bucket": "collegeapp-69e43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291708572033:android:09fa315c2ba71df3eed880",
+        "android_client_info": {
+          "package_name": "com.example.colegioapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv5TBoSNG6XaFOmloDjUJuClThEO97kVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291708572033:android:d2f39c501d2b4007eed880",
+        "android_client_info": {
+          "package_name": "com.example.collegeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv5TBoSNG6XaFOmloDjUJuClThEO97kVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

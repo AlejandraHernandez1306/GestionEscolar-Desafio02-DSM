@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Colegio App</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="register_title">Registrarse</string>
+    <string name="email_hint">Correo Electrónico</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="register_button">Registrarse</string>
+    <string name="no_account">¿No tienes cuenta? Regístrate</string>
+    <string name="have_account">¿Ya tienes cuenta? Inicia Sesión</string>
+    <string name="register_student_title">Registrar Estudiante</string>
+    <string name="name_hint">Nombre Completo</string>
+    <string name="age_hint">Edad</string>
+    <string name="address_hint">Dirección</string>
+    <string name="phone_hint">Teléfono</string>
+    <string name="save_button">Guardar</string>
+    <string name="register_grade_title">Registrar Nota</string>
+    <string name="student_spinner">Selecciona Estudiante</string>
+    <string name="grade_spinner">Selecciona Grado</string>
+    <string name="subject_spinner">Selecciona Materia</string>
+    <string name="final_grade_hint">Nota Final</string>
+    <string name="list_students_title">Lista de Estudiantes</string>
+    <string name="update_student_title">Actualizar/Eliminar Estudiante</string>
+    <string name="update_grade_title">Actualizar/Eliminar Nota</string>
+    <string name="update_button">Actualizar</string>
+    <string name="delete_button">Eliminar</string>
+    <string name="toast_success">Operación exitosa</string>
+    <string name="toast_error">Error: %1$s</string>
+    <string name="toast_invalid_grade">Nota debe estar entre 0 y 10</string>
+    <string name="toast_empty_fields">No dejar campos vacíos</string>
+</resources>
